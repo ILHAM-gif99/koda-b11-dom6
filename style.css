@@ -1,0 +1,27 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+}
+
+.inp{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 4px;
+    gap: 10px;
+    width: 200px;
+}
+
+input{
+    border: none;
+    height: 10px;
+}
+
+img{
+    width: 14px;
+    height: 14px;
+}
